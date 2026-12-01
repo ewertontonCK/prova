@@ -1,0 +1,69 @@
+body{
+    text-align: center;
+    background-color: rgb(255, 214, 164);
+    
+    
+}
+
+ header{
+    background-color: rgb(163, 108, 44);
+      border: 1px solid black;
+       border-radius: 30px;
+       
+ }
+ footer{
+    background-color: rgb(163, 107, 44);
+   border: 1px solid rgb(0, 0, 0);
+   border-radius: 30px;
+   
+ }
+
+ main{
+    padding-top: 100px;
+  
+   padding-bottom: 150px;
+
+ }
+ 
+.portfolio-card {
+    display: block;
+    width: 150px; /* Largura do quadrado */
+    height: 35px; /* Altura igual à largura para formar o quadrado */
+    margin: auto; /* Centraliza na tela */
+    border: 3px solid black; /* Borda preta que você pediu */
+    border-radius: 30px; /* Arredonda as pontas */
+    overflow: hidden; /* Esconde o que passar da borda arredondada */
+}
+ hr{
+
+    color: rgb(0, 0, 0);
+      font-size: 30px;/* font-size serve para dar espaço entre o <hr> */
+    
+     height: 5px; /* Altere este valor para definir a grossura */
+    background-color: black;
+
+
+    
+      
+ }
+
+ a p{ 
+    font-weight: bold;
+    border-radius: 10xp;
+    border-style: solid;
+    border-color: rgb(0, 0, 0);
+    padding: 15px;
+    text-align: center;
+    margin: 15px auto;
+    transition: 0.5s all;
+     width: 300px; 
+ }    
+ 
+ a p:hover{
+    background-color: rgb(153, 87, 24);
+    transform: scale(1.2);
+ }
+ .akinator{
+    width: 250px;
+    background-color: rgb(170, 108, 28);
+ }
